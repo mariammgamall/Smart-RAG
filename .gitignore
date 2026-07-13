@@ -1,11 +1,53 @@
-﻿__pycache__/
+# Python
+__pycache__/
 *.py[cod]
 *.pyo
 *.pyd
-.venv/
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.spec
+
+# Virtual environments
 venv/
+.venv/
 env/
-.pytest_cache/
-.mypy_cache/
+ENV/
+.env
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+secrets.toml
+config_local.py
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Jupyter
 .ipynb_checkpoints/
-.DS_Store
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# LLM / Vector store cache
+chroma_db/
+*.db
+faiss_index/
+*.pkl
+*.bin
+
+# OS files
+Thumbs.db
+Desktop.ini
